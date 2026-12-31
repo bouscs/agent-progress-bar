@@ -49,6 +49,7 @@ The time since the last action does not depend on the agent. The mod measures it
 ## What it changes in your sessions
 
 - Every agent's task gets that request added at the end, a few lines of text.
+- Agents use a few more tokens: that request, and one short tool call per report. They usually send a report along with their next step, so it seldom takes a turn of its own.
 - `report_progress` is in the tool list. It only updates the band, so it never asks for permission.
 - It reads and writes no files, and sends nothing anywhere.
 - In sessions without a prompt, such as `claude -p`, it does nothing.
