@@ -1,0 +1,12 @@
+{
+  "name": "agent-progress-bar",
+  "description": "Progress bars for Claude Code agents",
+  "owner": { "name": "bouscs" },
+  "plugins": [
+    {
+      "name": "agent-progress-bar",
+      "description": "A progress bar for every running agent, right above the prompt",
+      "source": "./"
+    }
+  ]
+}

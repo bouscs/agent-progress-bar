@@ -1,0 +1,19 @@
+{
+  "name": "agent-progress-bar",
+  "version": "0.1.0",
+  "description": "A progress bar for every running agent, right above the prompt: steps done, what it is doing now, and how long since its last action.",
+  "author": { "name": "bouscs" },
+  "license": "MIT",
+  "repository": "https://github.com/bouscs/agent-progress-bar",
+  "keywords": ["agents", "progress", "mod"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the words on the band: en (English) or pt (Portuguese)",
+      "options": ["en", "pt"],
+      "default": "en"
+    }
+  }
+}
